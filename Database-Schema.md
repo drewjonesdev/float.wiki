@@ -19,7 +19,7 @@ Table songs {
   title varchar [not null]
   created_at datetime [default: `now()`, not null]
   edited_at datetime [default: `now()`, not null]
- }  
+}  
  
 Table comments {
   id int [pk]
@@ -27,5 +27,6 @@ Table comments {
   song_id int [ref: > songs.id]
   content varchar [not null]
   created_at datetime [default: `now()`, not null]
+}
 ```
 

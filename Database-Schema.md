@@ -1,4 +1,5 @@
-![](https://cdn.discordapp.com/attachments/858135958729392152/933125563764330546/Screenshot_2022-01-18_152628.png)
+![](https://cdn.discordapp.com/attachments/858135958729392152/933126933896630332/Screenshot_2022-01-18_153302.png)
+
 ```
 Table users {
   id int [pk, increment] 
@@ -24,7 +25,7 @@ Table comments {
   id int [pk]
   user_id int [ref: > users.id]
   song_id int [ref: > songs.id]
-  content varchar
+  content varchar [not null]
   created_at datetime [default: `now()`, not null]
 ```
 

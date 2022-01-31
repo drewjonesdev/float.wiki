@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/858135958729392152/933134909181145158/Capture.PNG)
+![](https://media.discordapp.net/attachments/858135958729392152/937674502505119774/unknown.png?width=941&height=584)
 
 ```
 Table users {
@@ -7,8 +7,6 @@ Table users {
   email varchar [unique, not null]
   hashed_password varchar [not null]
   image varchar [not null]
-  city varchar
-  country varchar
   created_at datetime [default: `now()`]
   edited_at datetime [default: `now()`]
 }
